@@ -2,7 +2,7 @@
 // Cookie を使わない設定（client_storage:'none'）なので、EU の閲覧者にも同意バナーを出さずに数えられる。
 // 数えるもの: ページの閲覧（page_view）と、公式ストアへ進むボタンのクリック（cta_click）。どの面かは URL の最初の階層（ig / x / en / de / ko など）で分かる。
 (function () {
-  var GA_ID = "";
+  var GA_ID = "G-TBFC61MN2X";
   if (!GA_ID) return;
   var surface = location.pathname.split('/')[1] || 'root';
   var s = document.createElement('script');
