@@ -4,7 +4,10 @@
 (function () {
   var GA_ID = "G-TBFC61MN2X";
   if (!GA_ID) return;
+  // 面 = URL の最初の階層（ig / x / en / de / ko …）＋ ?s=媒体（ig / yt / pin / x / th / naver）。例: en_ig
   var surface = location.pathname.split('/')[1] || 'root';
+  var m = /[?&]s=([a-z]{1,8})/.exec(location.search);
+  if (m) surface = surface + '_' + m[1];
   var s = document.createElement('script');
   s.async = true;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
@@ -13,7 +16,7 @@
   function gtag() { dataLayer.push(arguments); }
   window.gtag = gtag;
   gtag('js', new Date());
-  gtag('config', GA_ID, { client_storage: 'none', content_group: surface });
+  gtag('config', GA_ID, { client_storage: 'none', content_group: surface, surface: surface });
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a.cta');
     if (!a) return;
