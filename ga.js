@@ -20,6 +20,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a.cta');
     if (!a) return;
-    gtag('event', 'cta_click', { surface: surface, cta_id: a.id || '', transport_type: 'beacon' });
+    // 2026-12-14: content_group をクリックにも付ける（付けないと GA4 の「コンテンツ グループ」でクリックが (not set) になり、媒体別に分けられない）
+    gtag('event', 'cta_click', { surface: surface, content_group: surface, cta_id: a.id || '', transport_type: 'beacon' });
   }, true);
 })();
