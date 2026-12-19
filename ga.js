@@ -5,7 +5,8 @@
   var GA_ID = "G-TBFC61MN2X";
   if (!GA_ID) return;
   // 面 = URL の最初の階層（ig / x / en / de / ko …）＋ ?s=媒体（ig / yt / pin / x / th / naver）。例: en_ig
-  var surface = location.pathname.split('/')[1] || 'root';
+  // 2026-12-20: 直下のページ（/）は検索用の入口。面の名前は search
+  var surface = location.pathname.split('/')[1] || 'search';
   var m = /[?&]s=([a-z]{1,8})/.exec(location.search);
   if (m) surface = surface + '_' + m[1];
   var s = document.createElement('script');

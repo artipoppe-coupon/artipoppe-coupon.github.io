@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://artipoppe-coupon.github.io/sitemap.xml
