@@ -24,6 +24,8 @@
   .intro .amount em{font-style:normal;font-size:16px;letter-spacing:.14em;color:var(--muted);
                     display:block;margin-top:6px}
   .intro p{font-size:13.5px;line-height:2;color:var(--muted);margin-top:20px}
+  .intro.first{padding-top:6px}
+  .intro p.how{font-size:13px;line-height:1.9;margin-top:14px}
 
   .cta{display:block;margin:30px 26px 0;padding:18px;text-align:center;text-decoration:none;
        background:var(--ink);color:#fff;font-size:15px;letter-spacing:.06em}
@@ -57,18 +59,23 @@
 
   <div class="mark sans">ARTIPOPPE</div>
 
-  <img class="shot" src="https://shop.artipoppe.com/31884/zeitgeist-monogamy-maiden-in-organic-cotton.jpg"
-       alt="Artipoppe ザイガイスト ベビーキャリアを着用したモデル" loading="eager">
-
-  <div class="intro">
+  <!-- 2026-12-25 並びを変えた: 割引・手順の1文・ボタンを最初の画面に出し、写真はその下へ。戻し方は README.md -->
+  <div class="intro first">
     <h1>Artipoppeのお友達紹介で<br>初回のお買い物が</h1>
     <span class="amount">¥8,500 OFF<em>ARTIPOPPE 公式プログラム</em></span>
+    <p class="how">手順は3つだけ。ボタンから公式ストアへ進み、<br>お好きな一点をカートに入れると、<br>会計時に割引が自動で入ります。</p>
+  </div>
+
+  <a class="cta sans" id="cta" href="#" style="margin-top:22px">公式ストアへ進む</a>
+  <p class="cta-note sans">artipoppe.com — 割引は会計時に自動で入ります</p>
+
+  <img class="shot" src="https://shop.artipoppe.com/31884/zeitgeist-monogamy-maiden-in-organic-cotton.jpg"
+       alt="Artipoppe ザイガイスト ベビーキャリアを着用したモデル" loading="eager" style="margin-top:30px">
+
+  <div class="intro" style="padding-top:0">
     <p>Artipoppeが公式に設けている「お友達紹介プログラム」の割引です。<br>
        このページの紹介リンクから公式ストアへ進むと適用されます。</p>
   </div>
-
-  <a class="cta sans" id="cta" href="#">公式ストアへ進む</a>
-  <p class="cta-note sans">artipoppe.com — 割引は会計時に自動で入ります</p>
 
   <div class="rule"></div>
 
